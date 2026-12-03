@@ -1,0 +1,8 @@
+{
+    "fragment_size": 2,
+    "sni_strategy": "fake_letter",
+    "dns_primary": "1.1.1.1",
+    "dns_secondary": "8.8.8.8",
+    "proxy_port": 10808,
+    "matrix_speed": 0.2
+}
